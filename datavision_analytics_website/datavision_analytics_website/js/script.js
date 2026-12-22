@@ -29,9 +29,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const body = encodeURIComponent(
         "Name: " + name + "\nEmail: " + email + "\nService: " + service + "\n\nProject details:\n" + message
       );
-      status.textContent = "Your email app should open with the enquiry details. Add your real business email address in contact.html before publishing.";
+      status.textContent = "Your email app should open with the enquiry details. Review the draft and send it from your email app.";
       status.classList.remove("error");
-      window.location.href = "mailto:hello@datavisionanalytics.example?subject=" + subject + "&body=" + body;
+      window.location.href = "mailto:tejat2119@gmail.com?subject=" + subject + "&body=" + body;
     });
   }
 });
