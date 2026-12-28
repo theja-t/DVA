@@ -13,29 +13,31 @@
     <script defer src="js/script.js"></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
-      <nav class="nav container">
+      <nav class="nav container" aria-label="Main navigation">
         <a class="brand" href="index.html"
-          ><span class="brand-mark">D<span>V</span></span
+          ><span class="brand-mark" aria-hidden="true">D<span>V</span></span
           ><span>DataVision <small>ANALYTICS</small></span></a
         ><button
           class="menu-toggle"
           aria-label="Toggle navigation"
           aria-expanded="false"
+          aria-controls="site-nav"
         >
-          ☰
+          <span aria-hidden="true">☰</span>
         </button>
-        <div class="nav-links">
+        <div class="nav-links" id="site-nav">
           <a href="index.html">Home</a><a href="about.html">About</a
           ><a href="services.html">Services</a
           ><a href="projects.html">Projects</a
-          ><a class="nav-cta active" href="contact.html"
-            >Let's talk <span>↗</span></a
+          ><a class="nav-cta active" aria-current="page" href="contact.html"
+            >Let's talk <span aria-hidden="true">↗</span></a
           >
         </div>
       </nav>
     </header>
-    <main>
+    <main id="main-content">
       <section class="page-hero container">
         <div class="eyebrow">CONTACT</div>
         <h1>Let's start with<br />a <span>good question.</span></h1>
@@ -53,15 +55,15 @@
             your data, we'd like to hear what you're working on.
           </p>
           <div class="contact-detail">
-            <span>✉</span>
+            <span aria-hidden="true">✉</span>
             <div><small>EMAIL</small><b>tejat16179@gmail.com</b></div>
           </div>
           <div class="contact-detail">
-            <span>⌖</span>
+            <span aria-hidden="true">⌖</span>
             <div><small>LOCATION</small><b>Andhra Pradesh, India</b></div>
           </div>
           <div class="contact-detail">
-            <span>☎</span>
+            <span aria-hidden="true">☎</span>
             <div>
               <small>PHONE</small
               ><b><a href="tel:+917732097702">+91 77320 97702</a></b>
@@ -105,7 +107,7 @@
             required
           ></textarea
           ><button class="btn btn-primary form-submit" type="submit">
-            Prepare email <span>↗</span>
+            Prepare email <span aria-hidden="true">↗</span>
           </button>
           <p class="form-status" id="formStatus" role="status">
             This demo form opens your email app; it does not store or transmit
@@ -117,7 +119,7 @@
     <footer class="footer">
       <div class="container footer-main">
         <a class="brand brand-light" href="index.html"
-          ><span class="brand-mark">D<span>V</span></span
+          ><span class="brand-mark" aria-hidden="true">D<span>V</span></span
           ><span>DataVision <small>ANALYTICS</small></span></a
         >
         <p>Transform Data. Discover Insights. Drive Growth.</p>
