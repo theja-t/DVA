@@ -13,7 +13,6 @@ document.addEventListener("DOMContentLoaded", () => {
   // Supabase settings (the publishable key is safe to keep in website code)
   const SUPABASE_URL = "https://fvyjixckrnhfqghzczzu.supabase.co";
   const SUPABASE_KEY = "sb_publishable_aahOq7Bg5p50NoKSiFQtvw_exCWoWb7";
-  const OWNER_EMAIL = "tejat16179@gmail.com";
 
   const form = document.getElementById("contactForm");
   if (form) {
@@ -53,20 +52,15 @@ document.addEventListener("DOMContentLoaded", () => {
         saved = false;
       }
 
-      const subject = encodeURIComponent("Website enquiry: " + service);
-      const body = encodeURIComponent(
-        "Name: " + name + "\nEmail: " + email + "\nService: " + service + "\n\nProject details:\n" + message
-      );
-
       if (saved) {
-        status.textContent = "Thank you! Your enquiry was received. Your email app will open so you can send a copy too.";
+        status.textContent = "Thank you! Your enquiry has been submitted. We will get back to you soon.";
+        status.classList.remove("error");
         form.reset();
       } else {
-        status.textContent = "We could not save your enquiry online, but your email app will open so you can send it directly.";
+        status.textContent = "Sorry, something went wrong and your enquiry was not sent. Please try again in a moment.";
         status.classList.add("error");
       }
       button.disabled = false;
-      window.location.href = "mailto:" + OWNER_EMAIL + "?subject=" + subject + "&body=" + body;
     });
   }
 });
